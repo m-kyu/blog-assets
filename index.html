@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blog-assets · 블로그 이미지 호스팅</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 40px 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
+                 "Malgun Gothic", "Noto Sans KR", sans-serif;
+    line-height: 1.6; color: #1a1a1a; background: #fafaf9;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  p.lead { margin: 0 0 28px; color: #6b6b6b; font-size: 0.95rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  li { background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; padding: 14px 16px; }
+  li code { font-size: 0.95rem; font-weight: 600; color: #0f766e; }
+  li span { display: block; font-size: 0.88rem; color: #6b6b6b; margin-top: 2px; }
+  footer { margin-top: 32px; font-size: 0.82rem; color: #8a8a8a; }
+  a { color: #0f766e; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16161a; color: #e8e8e8; }
+    li { background: #1f1f24; border-color: #2e2e35; }
+    li code { color: #5eead4; }
+    li span, p.lead, footer { color: #9a9a9a; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>blog-assets</h1>
+  <p class="lead">살림스펙노트 · 테크스펙노트 · 웰니스스펙 본문 이미지 호스팅. GitHub Pages로 직접 서빙됩니다.</p>
+
+  <ul>
+    <li><code>/salim/</code><span>살림스펙노트 (가전·생활꿈템) · 파일명 YYYY-MM-DD-N.png</span></li>
+    <li><code>/tech/</code><span>테크스펙노트 (개발·IT) · 파일명 YYYY-MM-DD-N.png</span></li>
+    <li><code>/wellness/</code><span>웰니스스펙 (건강·웰니스) · 파일명 YYYY-MM-DD-N.png</span></li>
+  </ul>
+
+  <footer>
+    이미지 URL 규칙: <a href="https://m-kyu.github.io/blog-assets/">https://m-kyu.github.io/blog-assets/</a> + <code>salim/2026-12-16-1.png</code>
+  </footer>
+</main>
+</body>
+</html>
